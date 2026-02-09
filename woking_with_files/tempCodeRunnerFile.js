@@ -1,0 +1,1 @@
+fs.writeFileSync("prasad.txt","prasad is good boy");
